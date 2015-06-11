@@ -1,3 +1,7 @@
+Start information:
+http://mysku.ru/blog/china-stores/31783.html - Как собрать мелкий коптер на БК моторах?
+http://mysku.ru/blog/china-stores/30852.html - Постройка DIY квадрокоптера. Часть 1 теория
+
 Basic components with links:
 
 1. GPS-tracker.
