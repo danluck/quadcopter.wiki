@@ -4,6 +4,7 @@ http://mysku.ru/blog/china-stores/30852.html - Постройка DIY квадр
 http://mysku.ru/blog/china-stores/23587.html - Строим небольшой квадрокоптер для фото-аэросъемки на контроллере Crius All In One Pro v2.0
 
 "Фриска надежнее и дальнобойная"
+http://www.banggood.com/FrSky-2_4G-ACCST-Taranis-X9D-Plus-Transmitter-p-940819.html
 
 
 Basic components with links:
