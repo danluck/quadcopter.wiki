@@ -14,10 +14,12 @@ http://www.aliexpress.com/item/2pcs-lot-Wireless-Module-NRF24L01-PA-LNA-with-Ant
 
 Basic components with links:
 
-1. GPS-tracker.
+1. Раму изготовить самостоятельно из дерева (липа).
+
+2. GPS-tracker.
 Use for find quadcopter if it lost.
 
 http://www.aliexpress.com/item/Mini-GPS-GSM-GPRS-Car-Vehicle-Tracker-TK102B-Realtime-tracking-device-person-Track-device/32251363507.html
 
-2. Полетный контроллер:
+3. Полетный контроллер:
 http://www.aliexpress.com/item/Side-Bended-Pin-APM2-6-ArduPilot-Mega-2-6-APM-Flight-Control-Board-Exterbal-Compass-w/32230698027.html
