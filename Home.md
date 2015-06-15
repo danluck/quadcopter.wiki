@@ -9,6 +9,8 @@ http://apmcopter.ru/how-to - инфо от Юлиана
 "Фриска надежнее и дальнобойная"
 http://www.banggood.com/FrSky-2_4G-ACCST-Taranis-X9D-Plus-Transmitter-p-940819.html
 
+Увеличить дальность управления квадрокоптера-игрушки V686G:
+http://www.aliexpress.com/item/2pcs-lot-Wireless-Module-NRF24L01-PA-LNA-with-Antenna-1000-Meters-Long-Distance-Free-Shipping-via/1742536296.html
 
 Basic components with links:
 
