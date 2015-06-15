@@ -10,7 +10,11 @@ http://apmcopter.ru/how-to - инфо от Юлиана
 http://www.banggood.com/FrSky-2_4G-ACCST-Taranis-X9D-Plus-Transmitter-p-940819.html
 
 Увеличить дальность управления квадрокоптера-игрушки V686G:
-http://www.aliexpress.com/item/2pcs-lot-Wireless-Module-NRF24L01-PA-LNA-with-Antenna-1000-Meters-Long-Distance-Free-Shipping-via/1742536296.html
+http://www.aliexpress.com/item/2pcs-lot-Wireless-Module-NRF24L01-PA-LNA-with-Antenna-1000-Meters-Long-Distance-Free-Shipping-via/1742536296.html - модуль с антенной
+
+http://www.ebay.com/itm/100mW-22dBm-2-4G-nRF24L01P-PA-LNA-Wireless-Transmission-Module-Shielding-Case-/131284999073 - 100 мВт модуль без антенны
+
+http://www.ebay.com/itm/2-4G-NRF24L01-PA-LNA-Wireless-Module-with-Ceramic-Antenna-1-27mm-Brand-New-/221799502965 - модуль с керамической антенной, нет данных о дальности
 
 Basic components with links:
 
