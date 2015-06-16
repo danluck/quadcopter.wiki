@@ -27,3 +27,4 @@ http://www.aliexpress.com/item/Mini-GPS-GSM-GPRS-Car-Vehicle-Tracker-TK102B-Real
 
 3. Полетный контроллер:
 http://www.aliexpress.com/item/Side-Bended-Pin-APM2-6-ArduPilot-Mega-2-6-APM-Flight-Control-Board-Exterbal-Compass-w/32230698027.html
+4. Камера XiaoMi Yi http://www.banggood.com/Original-XiaoYi-Ambarella-A7LS-BSI-CMOS-WIFI-Sports-Action-Camera-p-969228.html
